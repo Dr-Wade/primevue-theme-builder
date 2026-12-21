@@ -1,0 +1,187 @@
+/* The docs in the package's own default theme, Nordic: steel-blue primary on warm
+   grey surfaces, laid out like the demo app (white page, surface-50 sidebar, the
+   current item on the highlight tint). Every --tb-* value is read from
+   src/themes/nordic.ts (../tokens.ts); nothing here names a colour. */
+
+:root {
+  --vp-c-bg: var(--tb-surface-0);
+  --vp-c-bg-alt: var(--tb-surface-50);
+  --vp-c-bg-soft: var(--tb-surface-50);
+  --vp-c-bg-elv: var(--tb-surface-0);
+  --vp-sidebar-bg-color: var(--tb-surface-50);
+
+  --vp-c-text-1: var(--tb-surface-900);
+  --vp-c-text-2: var(--tb-surface-600);
+  --vp-c-text-3: var(--tb-surface-500);
+
+  --vp-c-border: var(--tb-surface-300);
+  --vp-c-divider: var(--tb-surface-200);
+  --vp-c-gutter: var(--tb-surface-200);
+
+  --vp-c-default-1: var(--tb-surface-300);
+  --vp-c-default-2: var(--tb-surface-200);
+  --vp-c-default-3: var(--tb-surface-100);
+  --vp-c-default-soft: var(--tb-surface-100);
+
+  --vp-code-bg: var(--tb-surface-100);
+  --vp-code-block-bg: var(--tb-surface-50);
+  --vp-code-block-divider-color: var(--tb-surface-200);
+
+  --vp-button-alt-bg: var(--tb-surface-100);
+  --vp-button-alt-hover-bg: var(--tb-surface-200);
+  --vp-button-alt-active-bg: var(--tb-surface-100);
+
+  --tb-item-hover: var(--tb-surface-100);
+}
+
+.dark {
+  --vp-c-bg: var(--tb-surface-900);
+  --vp-c-bg-alt: var(--tb-surface-950);
+  --vp-c-bg-soft: var(--tb-surface-800);
+  --vp-c-bg-elv: var(--tb-surface-800);
+  --vp-sidebar-bg-color: var(--tb-surface-950);
+
+  --vp-c-text-1: var(--tb-surface-0);
+  --vp-c-text-2: var(--tb-surface-300);
+  --vp-c-text-3: var(--tb-surface-400);
+
+  --vp-c-border: var(--tb-surface-600);
+  --vp-c-divider: var(--tb-surface-800);
+  --vp-c-gutter: var(--tb-surface-950);
+
+  --vp-c-default-1: var(--tb-surface-600);
+  --vp-c-default-2: var(--tb-surface-700);
+  --vp-c-default-3: var(--tb-surface-800);
+  --vp-c-default-soft: var(--tb-surface-800);
+
+  --vp-code-bg: var(--tb-surface-800);
+  --vp-code-block-bg: var(--tb-surface-950);
+  --vp-code-block-divider-color: var(--tb-surface-800);
+
+  --vp-button-alt-bg: var(--tb-surface-800);
+  --vp-button-alt-hover-bg: var(--tb-surface-700);
+  --vp-button-alt-active-bg: var(--tb-surface-800);
+
+  --tb-item-hover: var(--tb-surface-800);
+}
+
+/* The same in both schemes: the preset swaps the values under .dark. */
+:root,
+.dark {
+  --vp-nav-bg-color: var(--vp-c-bg);
+  --vp-nav-screen-bg-color: var(--vp-c-bg);
+  --vp-local-nav-bg-color: var(--vp-c-bg);
+
+  --vp-c-brand-1: var(--tb-primary-color);
+  --vp-c-brand-2: var(--tb-primary-hover-color);
+  --vp-c-brand-3: var(--tb-primary-color);
+  --vp-c-brand-soft: var(--tb-highlight-background);
+
+  --vp-c-tip-1: var(--tb-primary-color);
+  --vp-c-tip-2: var(--tb-primary-hover-color);
+  --vp-c-tip-3: var(--tb-primary-color);
+  --vp-c-tip-soft: var(--tb-highlight-background);
+
+  --vp-code-color: var(--tb-highlight-color);
+
+  --vp-button-brand-border: transparent;
+  --vp-button-brand-text: var(--tb-primary-inverse-color);
+  --vp-button-brand-bg: var(--tb-primary-color);
+  --vp-button-brand-hover-border: transparent;
+  --vp-button-brand-hover-text: var(--tb-primary-inverse-color);
+  --vp-button-brand-hover-bg: var(--tb-primary-hover-color);
+  --vp-button-brand-active-border: transparent;
+  --vp-button-brand-active-text: var(--tb-primary-inverse-color);
+  --vp-button-brand-active-bg: var(--tb-primary-active-color);
+  --vp-button-alt-border: transparent;
+  --vp-button-alt-text: var(--vp-c-text-1);
+  --vp-button-alt-hover-border: transparent;
+  --vp-button-alt-hover-text: var(--vp-c-text-1);
+  --vp-button-alt-active-border: transparent;
+  --vp-button-alt-active-text: var(--vp-c-text-1);
+
+  --vp-local-search-highlight-bg: var(--tb-highlight-background);
+  --vp-local-search-highlight-text: var(--tb-highlight-color);
+
+  /* The name in the primary, flat. */
+  --vp-home-hero-name-color: var(--tb-primary-color);
+  --vp-home-hero-name-background: none;
+}
+
+::selection {
+  background: var(--tb-highlight-focus-background);
+}
+
+/* Nordic's own focus ring: dashed, in the primary, set off from the element. */
+:focus-visible {
+  outline: var(--tb-focus-width) var(--tb-focus-style) var(--tb-focus-color);
+  outline-offset: var(--tb-focus-offset);
+}
+
+.vp-doc h1,
+.vp-doc h2,
+.vp-doc h3,
+.VPHero .name,
+.VPHero .text {
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.vp-doc a {
+  text-underline-offset: 3px;
+}
+
+/* Sidebar: the current page on the highlight tint, as the demo's nav marks its
+   section. (.VPSidebar outweighs the default theme's scoped rules.) */
+.VPSidebarItem.level-1 > .item {
+  margin-inline: -0.75rem;
+  padding-inline: 0.75rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.15s;
+}
+
+.VPSidebarItem.level-1.is-link > .item:hover {
+  background: var(--tb-item-hover);
+}
+
+.VPSidebarItem.level-1.is-active > .item,
+.VPSidebarItem.level-1.is-active > .item:hover {
+  background: var(--tb-highlight-background);
+}
+
+.VPSidebar .VPSidebarItem.level-1.is-link > .item > .link:hover .text {
+  color: var(--vp-c-text-1);
+}
+
+.VPSidebar .VPSidebarItem.level-1.is-active > .item .link > .text {
+  color: var(--tb-highlight-color);
+}
+
+.VPSidebarItem .item .indicator {
+  display: none;
+}
+
+/* Buttons and cards take the preset's radii, cards its shadow. */
+/* !important: the default theme sets the pill radius per size, in scoped rules. */
+.VPButton {
+  border-radius: var(--tb-radius-control) !important;
+  font-weight: 500;
+}
+
+.VPFeature.VPFeature {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: var(--tb-radius-card);
+  background-color: var(--vp-c-bg-elv);
+  box-shadow: var(--tb-shadow-card);
+}
+
+.custom-block,
+.vp-doc img {
+  border-radius: var(--tb-radius-control);
+}
+
+@media (min-width: 40rem) {
+  .vp-doc div[class*='language-'] {
+    border-radius: var(--tb-radius-control);
+  }
+}

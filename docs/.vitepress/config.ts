@@ -1,9 +1,12 @@
 import { defineConfig } from "vitepress";
+import { nordicTokensCss } from "./tokens.ts";
 
 export default defineConfig({
   title: "PrimeVue Theme Builder",
   description: "Build, preview, and export PrimeVue themes with a visual editor",
   base: "/primevue-theme-builder/",
+  // The docs theme's variables, from the Nordic preset (tokens.ts).
+  head: [["style", {}, nordicTokensCss()]],
   themeConfig: {
     nav: [
       { text: "Guide", link: "/guide/getting-started" },
@@ -32,7 +35,7 @@ export default defineConfig({
       },
     ],
     socialLinks: [
-      { icon: "github", link: "https://github.com/aadalen/theme-builder" },
+      { icon: "github", link: "https://github.com/Dr-Wade/primevue-theme-builder" },
     ],
   },
 });
